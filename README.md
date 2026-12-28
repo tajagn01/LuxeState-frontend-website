@@ -29,4 +29,4 @@ LuxeState is a premium luxury real estate application built for visual impact an
     ```
 
 ## Project Status
-🚧 **Building**
+ **Building**
